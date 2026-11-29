@@ -1,6 +1,6 @@
 # n0fr33w1f14u · Web3 Security
 
-Profiles: [Cantina](https://cantina.xyz/u/n0fr33w1f14u) · [Sherlock](https://audits.sherlock.xyz/watson/n0fr33w1f14u) · [HackenProof](https://hackenproof.com/hackers/n0fr33w1f14u)
+Profiles: [Cantina](https://cantina.xyz/u/n0fr33w1f14u) · [Sherlock](https://audits.sherlock.xyz/watson/n0fr33w1f14u) · [HackenProof](https://hackenproof.com/hackers/n0fr33w1f14u) · [Immunefi](https://immunefi.com/profile/n0fr33w1f14u/)
 
 ## Achievements
 
@@ -18,6 +18,12 @@ Profiles: [Cantina](https://cantina.xyz/u/n0fr33w1f14u) · [Sherlock](https://au
 | Apr 2026 | Code4rena | [K2](https://code4rena.com/audits/2026-04-k2) | 1 High | $0.01 | 71 |
 | Dec 2025 | Sherlock | [Monolith Stablecoin Factory](https://audits.sherlock.xyz/contests/1212) | 1 Medium | $27.25 | 20 |
 | Nov 2025 | Immunefi | [Vechain · Stargate Hayabusa](https://immunefi.com/audit-competition/audit-comp-vechain-stargate-hayabusa/information/) | 1 High | $13.00 | 48 |
+
+### Private audits
+
+| Date | Protocol | Findings |
+| --- | --- | --- |
+| Nov 2026 | Fix in progress | Fix in progress |
 
 ### Bug bounties
 
