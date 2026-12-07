@@ -21,9 +21,10 @@ Profiles: [Cantina](https://cantina.xyz/u/n0fr33w1f14u) · [Sherlock](https://au
 
 ### Private audits
 
-| Date | Protocol | Findings |
+| Date | Protocol | Report |
 | --- | --- | --- |
-| Nov 2026 | Fix in progress | Fix in progress |
+| Nov 2026 | BitChill | [Security review](https://github.com/Kann-Audits/Kann-Audits/blob/main/reports/pdf-format/BitChill-security-review-2026-12-02.pdf) |
+| Nov 2026 | Undisclosed | In progress |
 
 ### Bug bounties
 
